@@ -1,4 +1,4 @@
-###How to ban?
+### How to ban?
 Just try these commands in your `#public` channel after configuring jinora
 - `!ban nick cat` for adding nick `cat` to your list of reserved nicks at `jsonblob`
 - `!unban nick cat` for removing nick `cat` from your list of reserved nicks at `jsonblob`
